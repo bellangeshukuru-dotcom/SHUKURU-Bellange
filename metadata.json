@@ -1,0 +1,8 @@
+{
+  "name": "Time Earning",
+  "description": "A productivity helper that tracks real-time mock earnings based on custom wage rates to motivate and value your time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
